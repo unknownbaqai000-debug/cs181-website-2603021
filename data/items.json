@@ -1,0 +1,110 @@
+[
+  {
+    "id": "kb-65",
+    "name": "Apex 65 Aluminum Kit",
+    "category": "keyboards",
+    "switchType": "Hot-Swap (Linear Ready)",
+    "price": 18500,
+    "image": "images/kb-65.jpg",
+    "description": "Compact 65% CNC aluminum frame with gasket mount, sound-dampening foam, and USB-C connectivity."
+  },
+  {
+    "id": "kb-75",
+    "name": "Nova 75 Wireless Board",
+    "category": "keyboards",
+    "switchType": "Tactile Pre-built",
+    "price": 14900,
+    "image": "images/kb-75.jpg",
+    "description": "Tri-mode 75% layout with dedicated function row, rotary volume knob, and long-lasting 4000mAh battery."
+  },
+  {
+    "id": "kb-tkl",
+    "name": "Vector TKL Pro Keyboard",
+    "category": "keyboards",
+    "switchType": "Linear - 45g",
+    "price": 16200,
+    "image": "images/kb-tkl.jpg",
+    "description": "Tenkeyless gaming and coding layout with factory-lubed stabilizers and south-facing RGB."
+  },
+  {
+    "id": "kb-60",
+    "name": "Pulse 60 Compact Board",
+    "category": "keyboards",
+    "switchType": "Clicky - 50g",
+    "price": 11800,
+    "image": "images/kb-60.jpg",
+    "description": "Ultra-portable 60% mechanical board built for minimal desks and university backpacks."
+  },
+  {
+    "id": "sw-lin",
+    "name": "Obsidian Linear Switches (70x)",
+    "category": "switches",
+    "switchType": "Linear - 45g",
+    "price": 4200,
+    "image": "images/switches-linear.jpg",
+    "description": "Deep-sounding factory-lubed linear switches with smooth POM stems and zero scratch."
+  },
+  {
+    "id": "sw-tac",
+    "name": "Mocha Tactile Switches (70x)",
+    "category": "switches",
+    "switchType": "Tactile - 58g",
+    "price": 4600,
+    "image": "images/switches-tactile.jpg",
+    "description": "Rounded tactile bump right at the top of the keystroke, ideal for fast typing and coding."
+  },
+  {
+    "id": "sw-clk",
+    "name": "Jade Clicky Switches (70x)",
+    "category": "switches",
+    "switchType": "Clicky - 52g",
+    "price": 4400,
+    "image": "images/switches-clicky.jpg",
+    "description": "Crisp click-bar mechanism delivering satisfying audible and tactile feedback on every press."
+  },
+  {
+    "id": "kc-slate",
+    "name": "Slate PBT Keycap Set",
+    "category": "keycaps",
+    "switchType": "Cherry Profile",
+    "price": 5500,
+    "image": "images/keycaps-pbt.jpg",
+    "description": "135-key double-shot PBT set in charcoal and grey that resists oil shine over heavy daily use."
+  },
+  {
+    "id": "kc-cream",
+    "name": "Matcha Cream Keycap Set",
+    "category": "keycaps",
+    "switchType": "XDA Profile",
+    "price": 4900,
+    "image": "images/keycaps-cream.jpg",
+    "description": "Soft beige and sage-green dye-sublimated PBT caps with clean minimalist legends."
+  },
+  {
+    "id": "acc-mat",
+    "name": "Topo Minimalist Desk Mat",
+    "category": "accessories",
+    "switchType": "900x400mm Stitched",
+    "price": 2400,
+    "image": "images/deskmat-topo.jpg",
+    "description": "4mm thick waterproof cloth desk mat with smooth glide surface and anti-fray stitched edges."
+  },
+  {
+    "id": "acc-cable",
+    "name": "Aviator Coiled USB-C Cable",
+    "category": "accessories",
+    "switchType": "Double-Sleeved",
+    "price": 2800,
+    "image": "images/coiled-cable.jpg",
+    "description": "Heavy-duty paracord and techflex coiled cable featuring a detachable metal aviator connector."
+  },
+  {
+    "id": "acc-wrist",
+    "name": "Walnut Wood Wrist Rest",
+    "category": "accessories",
+    "switchType": "65% / 75% Fit",
+    "price": 3200,
+    "image": "images/wrist-rest.jpg",
+    "description": "Hand-finished solid walnut ergonomic rest with non-slip rubber feet for comfortable long sessions."
+  }
+]
