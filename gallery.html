@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog | Apex Keys</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">Apex Keys</a>
+      <button id="menu-toggle" class="menu-btn" aria-label="Toggle navigation">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Keyboard &amp; Desk Setup Catalog</h1>
+      <p>Browse all 12 curated parts loaded dynamically from JSON. Save your favorites with the wishlist button.</p>
+
+      <div class="controls">
+        <input type="search" id="search-input" placeholder="Search keyboards, switches, keycaps..." aria-label="Search catalog" />
+
+        <div class="sort-row">
+          <label for="sort-select">Sort by:</label>
+          <select id="sort-select">
+            <option value="default">Featured</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+            <option value="name-az">Name: A to Z</option>
+          </select>
+          <span class="saved-badge">Saved: <strong id="saved-count">0</strong></span>
+        </div>
+
+        <div id="filter-buttons" class="filter-group">
+          <button type="button" class="filter-btn active" data-category="all">All</button>
+          <button type="button" class="filter-btn" data-category="keyboards">Keyboards</button>
+          <button type="button" class="filter-btn" data-category="switches">Switches</button>
+          <button type="button" class="filter-btn" data-category="keycaps">Keycaps</button>
+          <button type="button" class="filter-btn" data-category="accessories">Accessories</button>
+          <button type="button" class="filter-btn" data-category="saved">Saved Only</button>
+        </div>
+      </div>
+
+      <p id="status-msg" class="status-msg"></p>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </section>
+  </main>
+
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close details">✕</button>
+      <img id="modal-img" src="images/hero-setup.jpg" alt="Selected product preview" />
+      <h2 id="modal-title">Product Name</h2>
+      <p id="modal-meta"></p>
+      <p id="modal-desc"></p>
+      <p id="modal-price" class="card-price"></p>
+      <a href="contact.html" class="btn">Request This Build</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="footer-year"></span> Apex Keys — Ahmed Hassan (2603021)</p>
+  </footer>
+</body>
+</html>
