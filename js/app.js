@@ -138,3 +138,62 @@ const loadCatalog = async () => {
 };
 
 loadCatalog();
+
+// Search, Category Filter & Sorting
+const searchInput = document.getElementById("search-input");
+const sortSelect = document.getElementById("sort-select");
+const filterButtons = document.querySelectorAll(".filter-btn");
+
+const applyFilters = () => {
+  const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
+  const sortValue = sortSelect ? sortSelect.value : "default";
+
+  let filtered = allItems.filter((item) => {
+    const matchesCategory =
+      activeCategory === "all"
+        ? true
+        : activeCategory === "saved"
+        ? savedIds.includes(item.id)
+        : item.category === activeCategory;
+
+    const matchesQuery =
+      item.name.toLowerCase().includes(query) ||
+      item.switchType.toLowerCase().includes(query) ||
+      item.category.toLowerCase().includes(query);
+
+    return matchesCategory && matchesQuery;
+  });
+
+  if (sortValue === "low-high") {
+    filtered = filtered.slice().sort((a, b) => a.price - b.price);
+  } else if (sortValue === "high-low") {
+    filtered = filtered.slice().sort((a, b) => b.price - a.price);
+  } else if (sortValue === "name-az") {
+    filtered = filtered.slice().sort((a, b) => a.name.localeCompare(b.name));
+  }
+
+  renderCards(filtered);
+};
+
+if (searchInput) searchInput.addEventListener("input", applyFilters);
+if (sortSelect) sortSelect.addEventListener("change", applyFilters);
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    filterButtons.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeCategory = btn.dataset.category;
+    applyFilters();
+  });
+});
+
+// Close Quick-View Modal
+const modalClose = document.getElementById("modal-close");
+const detailModal = document.getElementById("detail-modal");
+
+if (modalClose && detailModal) {
+  modalClose.addEventListener("click", () => detailModal.classList.add("hidden"));
+  detailModal.addEventListener("click", (e) => {
+    if (e.target === detailModal) detailModal.classList.add("hidden");
+  });
+}
