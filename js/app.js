@@ -197,3 +197,35 @@ if (modalClose && detailModal) {
     if (e.target === detailModal) detailModal.classList.add("hidden");
   });
 }
+// Contact Form Validation (No alert(), inline feedback only)
+const contactForm = document.getElementById("contact-form");
+const formFeedback = document.getElementById("form-feedback");
+
+if (contactForm && formFeedback) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const fullName = document.getElementById("full-name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const switchPref = document.getElementById("switch-pref").value;
+    const message = document.getElementById("message").value.trim();
+
+    formFeedback.className = "form-feedback";
+
+    if (fullName === "" || email === "" || switchPref === "" || message === "") {
+      formFeedback.textContent = "Please fill in all fields before submitting.";
+      formFeedback.classList.add("error");
+      return;
+    }
+
+    if (!email.includes("@") || !email.includes(".")) {
+      formFeedback.textContent = "Please enter a valid email address.";
+      formFeedback.classList.add("error");
+      return;
+    }
+
+    formFeedback.textContent = `Thank you, ${fullName}! Your ${switchPref} build request has been received.`;
+    formFeedback.classList.add("success");
+    contactForm.reset();
+  });
+}
