@@ -18,6 +18,18 @@ body.dark {
   --accent-hover: #7dd3fc;
   --border: #334155;
 }
+/* Mobile Safety & Polish */
+body {
+  overflow-x: hidden;
+}
+
+.info-box h3 {
+  margin-bottom: 0.4rem;
+}
+
+#care-guide {
+  margin-top: 2rem;
+}
 
 *, *::before, *::after {
   box-sizing: border-box;
