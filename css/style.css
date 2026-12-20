@@ -30,6 +30,155 @@ body {
 #care-guide {
   margin-top: 2rem;
 }
+/* =========================================================
+   Commit #19: Bug Fixes & Modern Visual Polish
+   ========================================================= */
+
+/* Smooth transitions & subtle background depth */
+body {
+  background-image: radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 40%),
+                    radial-gradient(circle at 85% 90%, rgba(2, 132, 199, 0.08), transparent 40%);
+  min-height: 100vh;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Fix invisible .btn text (override a:link / a:visited specificity) */
+a.btn:link,
+a.btn:visited,
+button.btn {
+  background-color: var(--accent);
+  color: #ffffff;
+  border: 2px solid var(--accent);
+  box-shadow: 0 6px 18px rgba(2, 132, 199, 0.25);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+body.dark a.btn:link,
+body.dark a.btn:visited,
+body.dark button.btn {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+a.btn:hover,
+button.btn:hover {
+  transform: translateY(-2px);
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  box-shadow: 0 10px 24px rgba(56, 189, 248, 0.35);
+}
+
+a.btn.btn-outline:link,
+a.btn.btn-outline:visited {
+  background-color: transparent;
+  color: var(--accent);
+  box-shadow: none;
+}
+
+a.btn.btn-outline:hover {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+body.dark a.btn.btn-outline:hover {
+  color: #0f172a;
+}
+
+/* Crisp table header text in dark mode */
+body.dark thead th {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+table {
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Modern Glass Navbar */
+.site-header {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+body.dark .site-header {
+  background-color: rgba(15, 23, 42, 0.82);
+}
+
+.logo {
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, var(--accent), #818cf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.nav-links a {
+  font-weight: 500;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+  background-color: rgba(56, 189, 248, 0.12);
+}
+
+/* Elevated Hero & Cards */
+.hero-text h1 {
+  letter-spacing: -0.03em;
+}
+
+.hero-img img {
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease;
+}
+
+.hero-img img:hover {
+  transform: scale(1.02);
+}
+
+.info-box,
+.card,
+.form-section {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.info-box:hover,
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 14px 30px rgba(56, 189, 248, 0.15);
+}
+
+.card-actions button.is-saved,
+.filter-btn.active,
+.filter-btn:hover {
+  color: #ffffff;
+}
+
+body.dark .card-actions button.is-saved,
+body.dark .filter-btn.active,
+body.dark .filter-btn:hover {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* Better spacing on About & Contact headings */
+.container h1 {
+  margin-bottom: 0.75rem;
+}
+
+.container h2 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.form-section h2 {
+  margin-top: 0;
+}
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -516,4 +665,28 @@ input:focus, select:focus, textarea:focus {
   .contact-layout {
     grid-template-columns: 1fr 1.2fr;
   }
+}
+
+/* Fix Dark Mode Button Text Visibility */
+body.dark a.btn.btn-outline:link,
+body.dark a.btn.btn-outline:visited {
+  background-color: transparent;
+  color: #38bdf8;
+  border-color: #38bdf8;
+}
+
+body.dark a.btn.btn-outline:hover {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+body.dark button.btn {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border-color: #38bdf8;
+}
+
+body.dark button.btn:hover {
+  background-color: #7dd3fc;
+  color: #0f172a;
 }
